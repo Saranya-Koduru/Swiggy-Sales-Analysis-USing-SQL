@@ -1,0 +1,35 @@
+Tutorial Questions :
+Basic KPIs -  •	Total Orders
+              •	Total Revenue (INR Million)
+              •	Average Dish Price
+              •	Average Rating
+Date-Based Analysis - •	Monthly order trends
+                      •	Quarterly order trends
+                      •	Year-wise growth
+                      •	Day-of-week patterns
+Location-Based Analysis - •	Top 10 cities by order volume
+                          •	Revenue contribution by states
+Food Performance -  • Top 10 restaurants by orders
+                    •	Top categories (Indian, Chinese, etc.)
+                    •	Most ordered dishes
+                    •	Cuisine performance → Orders + Avg Rating
+Customer Spending Insights - • Buckets of customer spend with total order distribution across these ranges:
+                                -	Under 100
+                                - 100–199
+                                - 200–299
+                                - 300–499
+                                - 500+ 
+Ratings Analysis - • Distribution of dish ratings from 1–5
+
+Additional Questions :
+• state wise restauarants count
+• revenue by month
+• revenue by dish
+• revenue by location
+• State-wise performance analysis by revenue
+• State-wise performance analysis by revenue per location
+• month over month revenue
+• famous dishes by revenue
+• relation between price and rating
+• Top 3 highest-rated locations within each city
+• states contribution to whole revenue
