@@ -1,4 +1,4 @@
-# Swiggy Sales Analysis using SQL
+# Swiggy Business Performance Analysis
 
 ## Project Overview
 
