@@ -123,15 +123,11 @@ Validation revealed issues such as whitespace inconsistencies and a large number
 
 ---
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
-This project was inspired by a SQL tutorial from the **Data Tutorials** YouTube channel 😊, which provided valuable guidance on data ingestion, dimensional modeling, and SQL-based business analysis.
+Inspired by the SQL tutorial series from **Data Tutorials** YouTube channel, which provided guidance on data ingestion, dimensional modeling, and SQL-based analysis. Additional validation, exploration, and business insights were independently developed as part of this project.   
+[YouTube Video](https://www.youtube.com/watch?v=baVm9YUgBIQ)   
 
-The tutorial served as a strong foundation for understanding the overall workflow, while additional exploratory analysis, data validation, and business insights were independently developed as part of my learning journey.
-
-Special thanks to the **Data Tutorials** channel for their clear and practical content 🤝, which helped in gaining hands-on experience with real-world data and analytical workflows
-
-[YouTube Video](https://www.youtube.com/watch?v=baVm9YUgBIQ)
 
 ---
 
